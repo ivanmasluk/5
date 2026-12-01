@@ -1,0 +1,648 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Исходные файлы">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Файлы заголовков">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Файлы ресурсов">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Attributes">
+      <UniqueIdentifier>{bcd25e65-79f6-4fe3-86c4-731af382c3ca}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Base">
+      <UniqueIdentifier>{12ae4fb2-f163-4044-86d8-67c15ef7a9a1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Buildings">
+      <UniqueIdentifier>{50f6d735-a20f-4541-ba50-aaa68698b840}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Commands">
+      <UniqueIdentifier>{03956b22-d6e9-44b0-a937-8de7dae29d5a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Events">
+      <UniqueIdentifier>{dfeb6d25-3b51-448b-b339-eb6de8fa1f97}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Facade">
+      <UniqueIdentifier>{97baf28e-6b94-4040-ac76-44d1062f1150}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Factories">
+      <UniqueIdentifier>{478ed4f9-7075-4ed5-bd4f-841be8ff7faa}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Handlers">
+      <UniqueIdentifier>{2dee8991-4ac1-4a06-adce-020696ca8d49}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Logging">
+      <UniqueIdentifier>{21c1b453-28ee-4255-b5b1-766685de4dc8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Mediator">
+      <UniqueIdentifier>{d5179825-0f0a-408b-b02c-6b57e0fb3d73}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="NeutralObjects">
+      <UniqueIdentifier>{a19d7906-fd0a-433e-96e2-474874b235c0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SaveLoad">
+      <UniqueIdentifier>{f1fbf741-210f-4f69-8916-c9385a848232}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Strategies">
+      <UniqueIdentifier>{8d5d0cfd-c2e6-4ae9-b99b-d0f49d7d66f6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Systems">
+      <UniqueIdentifier>{06ea9bae-6cea-448a-850e-a23284055471}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Terrain">
+      <UniqueIdentifier>{94dd9c99-f013-4994-8162-97b353092bdf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Units">
+      <UniqueIdentifier>{f584a190-8887-429c-a577-c59afd6eafd9}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="GameField.cpp">
+      <Filter>Исходные файлы</Filter>
+    </ClCompile>
+    <ClCompile Include="GameFieldIterator.cpp">
+      <Filter>Исходные файлы</Filter>
+    </ClCompile>
+    <ClCompile Include="main.cpp">
+      <Filter>Исходные файлы</Filter>
+    </ClCompile>
+    <ClCompile Include="Attributes\Armor.cpp">
+      <Filter>Attributes</Filter>
+    </ClCompile>
+    <ClCompile Include="Attributes\Attack.cpp">
+      <Filter>Attributes</Filter>
+    </ClCompile>
+    <ClCompile Include="Attributes\Health.cpp">
+      <Filter>Attributes</Filter>
+    </ClCompile>
+    <ClCompile Include="Base\Base.cpp">
+      <Filter>Base</Filter>
+    </ClCompile>
+    <ClCompile Include="Buildings\Barracks.cpp">
+      <Filter>Buildings</Filter>
+    </ClCompile>
+    <ClCompile Include="Buildings\Building.cpp">
+      <Filter>Buildings</Filter>
+    </ClCompile>
+    <ClCompile Include="Buildings\Hospital.cpp">
+      <Filter>Buildings</Filter>
+    </ClCompile>
+    <ClCompile Include="Buildings\Laboratory.cpp">
+      <Filter>Buildings</Filter>
+    </ClCompile>
+    <ClCompile Include="Buildings\Warehouse.cpp">
+      <Filter>Buildings</Filter>
+    </ClCompile>
+    <ClCompile Include="Commands\AttackCommand.cpp">
+      <Filter>Commands</Filter>
+    </ClCompile>
+    <ClCompile Include="Commands\BuildBuildingCommand.cpp">
+      <Filter>Commands</Filter>
+    </ClCompile>
+    <ClCompile Include="Commands\CollectResourceCommand.cpp">
+      <Filter>Commands</Filter>
+    </ClCompile>
+    <ClCompile Include="Commands\Command.cpp">
+      <Filter>Commands</Filter>
+    </ClCompile>
+    <ClCompile Include="Commands\CommandHistory.cpp">
+      <Filter>Commands</Filter>
+    </ClCompile>
+    <ClCompile Include="Commands\CreateUnitCommand.cpp">
+      <Filter>Commands</Filter>
+    </ClCompile>
+    <ClCompile Include="Commands\DistributeResourcesCommand.cpp">
+      <Filter>Commands</Filter>
+    </ClCompile>
+    <ClCompile Include="Commands\HealCommand.cpp">
+      <Filter>Commands</Filter>
+    </ClCompile>
+    <ClCompile Include="Commands\LoadCommand.cpp">
+      <Filter>Commands</Filter>
+    </ClCompile>
+    <ClCompile Include="Commands\MoveUnitCommand.cpp">
+      <Filter>Commands</Filter>
+    </ClCompile>
+    <ClCompile Include="Commands\ProduceUnitCommand.cpp">
+      <Filter>Commands</Filter>
+    </ClCompile>
+    <ClCompile Include="Commands\ResearchCommand.cpp">
+      <Filter>Commands</Filter>
+    </ClCompile>
+    <ClCompile Include="Commands\SaveCommand.cpp">
+      <Filter>Commands</Filter>
+    </ClCompile>
+    <ClCompile Include="Commands\StatsCommand.cpp">
+      <Filter>Commands</Filter>
+    </ClCompile>
+    <ClCompile Include="Facade\GameFacade.cpp">
+      <Filter>Facade</Filter>
+    </ClCompile>
+    <ClCompile Include="Factories\ArcherFactory.cpp">
+      <Filter>Factories</Filter>
+    </ClCompile>
+    <ClCompile Include="Factories\CavalryFactory.cpp">
+      <Filter>Factories</Filter>
+    </ClCompile>
+    <ClCompile Include="Factories\InfantryFactory.cpp">
+      <Filter>Factories</Filter>
+    </ClCompile>
+    <ClCompile Include="Handlers\AttackHandler.cpp">
+      <Filter>Handlers</Filter>
+    </ClCompile>
+    <ClCompile Include="Handlers\BuildHandler.cpp">
+      <Filter>Handlers</Filter>
+    </ClCompile>
+    <ClCompile Include="Handlers\CollectHandler.cpp">
+      <Filter>Handlers</Filter>
+    </ClCompile>
+    <ClCompile Include="Handlers\CreateHandler.cpp">
+      <Filter>Handlers</Filter>
+    </ClCompile>
+    <ClCompile Include="Handlers\Handler.cpp">
+      <Filter>Handlers</Filter>
+    </ClCompile>
+    <ClCompile Include="Handlers\HealHandler.cpp">
+      <Filter>Handlers</Filter>
+    </ClCompile>
+    <ClCompile Include="Handlers\LoadHandler.cpp">
+      <Filter>Handlers</Filter>
+    </ClCompile>
+    <ClCompile Include="Handlers\MoveHandler.cpp">
+      <Filter>Handlers</Filter>
+    </ClCompile>
+    <ClCompile Include="Handlers\ProduceHandler.cpp">
+      <Filter>Handlers</Filter>
+    </ClCompile>
+    <ClCompile Include="Handlers\ResearchHandler.cpp">
+      <Filter>Handlers</Filter>
+    </ClCompile>
+    <ClCompile Include="Handlers\SaveHandler.cpp">
+      <Filter>Handlers</Filter>
+    </ClCompile>
+    <ClCompile Include="Handlers\SetFormatHandler.cpp">
+      <Filter>Handlers</Filter>
+    </ClCompile>
+    <ClCompile Include="Handlers\SetLoggerHandler.cpp">
+      <Filter>Handlers</Filter>
+    </ClCompile>
+    <ClCompile Include="Handlers\StatsHandler.cpp">
+      <Filter>Handlers</Filter>
+    </ClCompile>
+    <ClCompile Include="Logging\ConsoleLogger.cpp">
+      <Filter>Logging</Filter>
+    </ClCompile>
+    <ClCompile Include="Logging\CsvFormatter.cpp">
+      <Filter>Logging</Filter>
+    </ClCompile>
+    <ClCompile Include="Logging\FileLogger.cpp">
+      <Filter>Logging</Filter>
+    </ClCompile>
+    <ClCompile Include="Logging\FormatterFactory.cpp">
+      <Filter>Logging</Filter>
+    </ClCompile>
+    <ClCompile Include="Logging\JsonFormatter.cpp">
+      <Filter>Logging</Filter>
+    </ClCompile>
+    <ClCompile Include="Logging\LogEvent.cpp">
+      <Filter>Logging</Filter>
+    </ClCompile>
+    <ClCompile Include="Logging\LoggingProxy.cpp">
+      <Filter>Logging</Filter>
+    </ClCompile>
+    <ClCompile Include="Logging\NullLogger.cpp">
+      <Filter>Logging</Filter>
+    </ClCompile>
+    <ClCompile Include="Logging\TextFormatter.cpp">
+      <Filter>Logging</Filter>
+    </ClCompile>
+    <ClCompile Include="Mediator\GameMediator.cpp">
+      <Filter>Mediator</Filter>
+    </ClCompile>
+    <ClCompile Include="NeutralObjects\Altar.cpp">
+      <Filter>NeutralObjects</Filter>
+    </ClCompile>
+    <ClCompile Include="NeutralObjects\EnergySource.cpp">
+      <Filter>NeutralObjects</Filter>
+    </ClCompile>
+    <ClCompile Include="NeutralObjects\NeutralObject.cpp">
+      <Filter>NeutralObjects</Filter>
+    </ClCompile>
+    <ClCompile Include="NeutralObjects\NeutralOperators.cpp">
+      <Filter>NeutralObjects</Filter>
+    </ClCompile>
+    <ClCompile Include="NeutralObjects\NeutralWorld.cpp">
+      <Filter>NeutralObjects</Filter>
+    </ClCompile>
+    <ClCompile Include="NeutralObjects\Trap.cpp">
+      <Filter>NeutralObjects</Filter>
+    </ClCompile>
+    <ClCompile Include="NeutralObjects\TreasureChest.cpp">
+      <Filter>NeutralObjects</Filter>
+    </ClCompile>
+    <ClCompile Include="SaveLoad\FileValidator.cpp">
+      <Filter>SaveLoad</Filter>
+    </ClCompile>
+    <ClCompile Include="SaveLoad\GameEngine.cpp">
+      <Filter>SaveLoad</Filter>
+    </ClCompile>
+    <ClCompile Include="SaveLoad\GameLoader.cpp">
+      <Filter>SaveLoad</Filter>
+    </ClCompile>
+    <ClCompile Include="SaveLoad\GameMemento.cpp">
+      <Filter>SaveLoad</Filter>
+    </ClCompile>
+    <ClCompile Include="SaveLoad\GameSaver.cpp">
+      <Filter>SaveLoad</Filter>
+    </ClCompile>
+    <ClCompile Include="Strategies\AttackBoostStrategy.cpp">
+      <Filter>Strategies</Filter>
+    </ClCompile>
+    <ClCompile Include="Strategies\DamageStrategy.cpp">
+      <Filter>Strategies</Filter>
+    </ClCompile>
+    <ClCompile Include="Strategies\HealthRestoreStrategy.cpp">
+      <Filter>Strategies</Filter>
+    </ClCompile>
+    <ClCompile Include="Strategies\ResourceStrategy.cpp">
+      <Filter>Strategies</Filter>
+    </ClCompile>
+    <ClCompile Include="Systems\BuildingManager.cpp">
+      <Filter>Systems</Filter>
+    </ClCompile>
+    <ClCompile Include="Systems\CombatSystem.cpp">
+      <Filter>Systems</Filter>
+    </ClCompile>
+    <ClCompile Include="Systems\ResourceSystem.cpp">
+      <Filter>Systems</Filter>
+    </ClCompile>
+    <ClCompile Include="Systems\UnitManager.cpp">
+      <Filter>Systems</Filter>
+    </ClCompile>
+    <ClCompile Include="Terrain\Forest.cpp">
+      <Filter>Terrain</Filter>
+    </ClCompile>
+    <ClCompile Include="Terrain\Mountains.cpp">
+      <Filter>Terrain</Filter>
+    </ClCompile>
+    <ClCompile Include="Terrain\Plains.cpp">
+      <Filter>Terrain</Filter>
+    </ClCompile>
+    <ClCompile Include="Terrain\Swamp.cpp">
+      <Filter>Terrain</Filter>
+    </ClCompile>
+    <ClCompile Include="Terrain\TerrainMap.cpp">
+      <Filter>Terrain</Filter>
+    </ClCompile>
+    <ClCompile Include="Terrain\TerrainProxy.cpp">
+      <Filter>Terrain</Filter>
+    </ClCompile>
+    <ClCompile Include="Units\Archer.cpp">
+      <Filter>Units</Filter>
+    </ClCompile>
+    <ClCompile Include="Units\Cataphract.cpp">
+      <Filter>Units</Filter>
+    </ClCompile>
+    <ClCompile Include="Units\Cavalry.cpp">
+      <Filter>Units</Filter>
+    </ClCompile>
+    <ClCompile Include="Units\HeavyArcher.cpp">
+      <Filter>Units</Filter>
+    </ClCompile>
+    <ClCompile Include="Units\HorseArcher.cpp">
+      <Filter>Units</Filter>
+    </ClCompile>
+    <ClCompile Include="Units\Infantry.cpp">
+      <Filter>Units</Filter>
+    </ClCompile>
+    <ClCompile Include="Units\LightArcher.cpp">
+      <Filter>Units</Filter>
+    </ClCompile>
+    <ClCompile Include="Units\Spearman.cpp">
+      <Filter>Units</Filter>
+    </ClCompile>
+    <ClCompile Include="Units\Swordsman.cpp">
+      <Filter>Units</Filter>
+    </ClCompile>
+    <ClCompile Include="Units\Unit.cpp">
+      <Filter>Units</Filter>
+    </ClCompile>
+    <ClCompile Include="Units\UnitTypeInfo.cpp">
+      <Filter>Units</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="GameField.h">
+      <Filter>Исходные файлы</Filter>
+    </ClInclude>
+    <ClInclude Include="GameFieldIterator.h">
+      <Filter>Исходные файлы</Filter>
+    </ClInclude>
+    <ClInclude Include="Attributes\Armor.h">
+      <Filter>Attributes</Filter>
+    </ClInclude>
+    <ClInclude Include="Attributes\Attack.h">
+      <Filter>Attributes</Filter>
+    </ClInclude>
+    <ClInclude Include="Attributes\Health.h">
+      <Filter>Attributes</Filter>
+    </ClInclude>
+    <ClInclude Include="Base\Base.h">
+      <Filter>Base</Filter>
+    </ClInclude>
+    <ClInclude Include="Buildings\Barracks.h">
+      <Filter>Buildings</Filter>
+    </ClInclude>
+    <ClInclude Include="Buildings\Building.h">
+      <Filter>Buildings</Filter>
+    </ClInclude>
+    <ClInclude Include="Buildings\Hospital.h">
+      <Filter>Buildings</Filter>
+    </ClInclude>
+    <ClInclude Include="Buildings\Laboratory.h">
+      <Filter>Buildings</Filter>
+    </ClInclude>
+    <ClInclude Include="Buildings\Warehouse.h">
+      <Filter>Buildings</Filter>
+    </ClInclude>
+    <ClInclude Include="Commands\AttackCommand.h">
+      <Filter>Commands</Filter>
+    </ClInclude>
+    <ClInclude Include="Commands\BuildBuildingCommand.h">
+      <Filter>Commands</Filter>
+    </ClInclude>
+    <ClInclude Include="Commands\CollectResourceCommand.h">
+      <Filter>Commands</Filter>
+    </ClInclude>
+    <ClInclude Include="Commands\Command.h">
+      <Filter>Commands</Filter>
+    </ClInclude>
+    <ClInclude Include="Commands\CommandHistory.h">
+      <Filter>Commands</Filter>
+    </ClInclude>
+    <ClInclude Include="Commands\CreateUnitCommand.h">
+      <Filter>Commands</Filter>
+    </ClInclude>
+    <ClInclude Include="Commands\DistributeResourcesCommand.h">
+      <Filter>Commands</Filter>
+    </ClInclude>
+    <ClInclude Include="Commands\HealCommand.h">
+      <Filter>Commands</Filter>
+    </ClInclude>
+    <ClInclude Include="Commands\LoadCommand.h">
+      <Filter>Commands</Filter>
+    </ClInclude>
+    <ClInclude Include="Commands\MoveUnitCommand.h">
+      <Filter>Commands</Filter>
+    </ClInclude>
+    <ClInclude Include="Commands\ProduceUnitCommand.h">
+      <Filter>Commands</Filter>
+    </ClInclude>
+    <ClInclude Include="Commands\ResearchCommand.h">
+      <Filter>Commands</Filter>
+    </ClInclude>
+    <ClInclude Include="Commands\SaveCommand.h">
+      <Filter>Commands</Filter>
+    </ClInclude>
+    <ClInclude Include="Commands\StatsCommand.h">
+      <Filter>Commands</Filter>
+    </ClInclude>
+    <ClInclude Include="Events\IObservable.h">
+      <Filter>Events</Filter>
+    </ClInclude>
+    <ClInclude Include="Events\IObserver.h">
+      <Filter>Events</Filter>
+    </ClInclude>
+    <ClInclude Include="Events\UnitEvent.h">
+      <Filter>Events</Filter>
+    </ClInclude>
+    <ClInclude Include="Facade\GameFacade.h">
+      <Filter>Facade</Filter>
+    </ClInclude>
+    <ClInclude Include="Factories\ArcherFactory.h">
+      <Filter>Factories</Filter>
+    </ClInclude>
+    <ClInclude Include="Factories\CavalryFactory.h">
+      <Filter>Factories</Filter>
+    </ClInclude>
+    <ClInclude Include="Factories\InfantryFactory.h">
+      <Filter>Factories</Filter>
+    </ClInclude>
+    <ClInclude Include="Factories\UnitFactory.h">
+      <Filter>Factories</Filter>
+    </ClInclude>
+    <ClInclude Include="Handlers\AttackHandler.h">
+      <Filter>Handlers</Filter>
+    </ClInclude>
+    <ClInclude Include="Handlers\BuildHandler.h">
+      <Filter>Handlers</Filter>
+    </ClInclude>
+    <ClInclude Include="Handlers\ChainBuilder.h">
+      <Filter>Handlers</Filter>
+    </ClInclude>
+    <ClInclude Include="Handlers\CollectHandler.h">
+      <Filter>Handlers</Filter>
+    </ClInclude>
+    <ClInclude Include="Handlers\CreateHandler.h">
+      <Filter>Handlers</Filter>
+    </ClInclude>
+    <ClInclude Include="Handlers\Handler.h">
+      <Filter>Handlers</Filter>
+    </ClInclude>
+    <ClInclude Include="Handlers\HealHandler.h">
+      <Filter>Handlers</Filter>
+    </ClInclude>
+    <ClInclude Include="Handlers\LoadHandler.h">
+      <Filter>Handlers</Filter>
+    </ClInclude>
+    <ClInclude Include="Handlers\MoveHandler.h">
+      <Filter>Handlers</Filter>
+    </ClInclude>
+    <ClInclude Include="Handlers\ProduceHandler.h">
+      <Filter>Handlers</Filter>
+    </ClInclude>
+    <ClInclude Include="Handlers\ResearchHandler.h">
+      <Filter>Handlers</Filter>
+    </ClInclude>
+    <ClInclude Include="Handlers\SaveHandler.h">
+      <Filter>Handlers</Filter>
+    </ClInclude>
+    <ClInclude Include="Handlers\SetFormatHandler.h">
+      <Filter>Handlers</Filter>
+    </ClInclude>
+    <ClInclude Include="Handlers\SetLoggerHandler.h">
+      <Filter>Handlers</Filter>
+    </ClInclude>
+    <ClInclude Include="Handlers\StatsHandler.h">
+      <Filter>Handlers</Filter>
+    </ClInclude>
+    <ClInclude Include="Logging\ConsoleLogger.h">
+      <Filter>Logging</Filter>
+    </ClInclude>
+    <ClInclude Include="Logging\CsvFormatter.h">
+      <Filter>Logging</Filter>
+    </ClInclude>
+    <ClInclude Include="Logging\FileLogger.h">
+      <Filter>Logging</Filter>
+    </ClInclude>
+    <ClInclude Include="Logging\FormatterFactory.h">
+      <Filter>Logging</Filter>
+    </ClInclude>
+    <ClInclude Include="Logging\ILogFormatter.h">
+      <Filter>Logging</Filter>
+    </ClInclude>
+    <ClInclude Include="Logging\ILogger.h">
+      <Filter>Logging</Filter>
+    </ClInclude>
+    <ClInclude Include="Logging\JsonFormatter.h">
+      <Filter>Logging</Filter>
+    </ClInclude>
+    <ClInclude Include="Logging\LogEvent.h">
+      <Filter>Logging</Filter>
+    </ClInclude>
+    <ClInclude Include="Logging\LoggingProxy.h">
+      <Filter>Logging</Filter>
+    </ClInclude>
+    <ClInclude Include="Logging\NullLogger.h">
+      <Filter>Logging</Filter>
+    </ClInclude>
+    <ClInclude Include="Logging\TextFormatter.h">
+      <Filter>Logging</Filter>
+    </ClInclude>
+    <ClInclude Include="Mediator\GameMediator.h">
+      <Filter>Mediator</Filter>
+    </ClInclude>
+    <ClInclude Include="NeutralObjects\Altar.h">
+      <Filter>NeutralObjects</Filter>
+    </ClInclude>
+    <ClInclude Include="NeutralObjects\EnergySource.h">
+      <Filter>NeutralObjects</Filter>
+    </ClInclude>
+    <ClInclude Include="NeutralObjects\NeutralObject.h">
+      <Filter>NeutralObjects</Filter>
+    </ClInclude>
+    <ClInclude Include="NeutralObjects\NeutralOperators.h">
+      <Filter>NeutralObjects</Filter>
+    </ClInclude>
+    <ClInclude Include="NeutralObjects\NeutralWorld.h">
+      <Filter>NeutralObjects</Filter>
+    </ClInclude>
+    <ClInclude Include="NeutralObjects\Trap.h">
+      <Filter>NeutralObjects</Filter>
+    </ClInclude>
+    <ClInclude Include="NeutralObjects\TreasureChest.h">
+      <Filter>NeutralObjects</Filter>
+    </ClInclude>
+    <ClInclude Include="SaveLoad\FileValidator.h">
+      <Filter>SaveLoad</Filter>
+    </ClInclude>
+    <ClInclude Include="SaveLoad\GameEngine.h">
+      <Filter>SaveLoad</Filter>
+    </ClInclude>
+    <ClInclude Include="SaveLoad\GameLoader.h">
+      <Filter>SaveLoad</Filter>
+    </ClInclude>
+    <ClInclude Include="SaveLoad\GameMemento.h">
+      <Filter>SaveLoad</Filter>
+    </ClInclude>
+    <ClInclude Include="SaveLoad\GameSaver.h">
+      <Filter>SaveLoad</Filter>
+    </ClInclude>
+    <ClInclude Include="SaveLoad\SaveData.h">
+      <Filter>SaveLoad</Filter>
+    </ClInclude>
+    <ClInclude Include="Strategies\AttackBoostStrategy.h">
+      <Filter>Strategies</Filter>
+    </ClInclude>
+    <ClInclude Include="Strategies\DamageStrategy.h">
+      <Filter>Strategies</Filter>
+    </ClInclude>
+    <ClInclude Include="Strategies\HealthRestoreStrategy.h">
+      <Filter>Strategies</Filter>
+    </ClInclude>
+    <ClInclude Include="Strategies\IInteractionStrategy.h">
+      <Filter>Strategies</Filter>
+    </ClInclude>
+    <ClInclude Include="Strategies\ResourceStrategy.h">
+      <Filter>Strategies</Filter>
+    </ClInclude>
+    <ClInclude Include="Systems\BuildingManager.h">
+      <Filter>Systems</Filter>
+    </ClInclude>
+    <ClInclude Include="Systems\CombatSystem.h">
+      <Filter>Systems</Filter>
+    </ClInclude>
+    <ClInclude Include="Systems\ResourceSystem.h">
+      <Filter>Systems</Filter>
+    </ClInclude>
+    <ClInclude Include="Systems\UnitManager.h">
+      <Filter>Systems</Filter>
+    </ClInclude>
+    <ClInclude Include="Terrain\Forest.h">
+      <Filter>Terrain</Filter>
+    </ClInclude>
+    <ClInclude Include="Terrain\Mountains.h">
+      <Filter>Terrain</Filter>
+    </ClInclude>
+    <ClInclude Include="Terrain\Plains.h">
+      <Filter>Terrain</Filter>
+    </ClInclude>
+    <ClInclude Include="Terrain\Swamp.h">
+      <Filter>Terrain</Filter>
+    </ClInclude>
+    <ClInclude Include="Terrain\Terrain.h">
+      <Filter>Terrain</Filter>
+    </ClInclude>
+    <ClInclude Include="Terrain\TerrainMap.h">
+      <Filter>Terrain</Filter>
+    </ClInclude>
+    <ClInclude Include="Terrain\TerrainProxy.h">
+      <Filter>Terrain</Filter>
+    </ClInclude>
+    <ClInclude Include="Terrain\TerrainType.h">
+      <Filter>Terrain</Filter>
+    </ClInclude>
+    <ClInclude Include="Units\Archer.h">
+      <Filter>Units</Filter>
+    </ClInclude>
+    <ClInclude Include="Units\Cataphract.h">
+      <Filter>Units</Filter>
+    </ClInclude>
+    <ClInclude Include="Units\Cavalry.h">
+      <Filter>Units</Filter>
+    </ClInclude>
+    <ClInclude Include="Units\HeavyArcher.h">
+      <Filter>Units</Filter>
+    </ClInclude>
+    <ClInclude Include="Units\HorseArcher.h">
+      <Filter>Units</Filter>
+    </ClInclude>
+    <ClInclude Include="Units\Infantry.h">
+      <Filter>Units</Filter>
+    </ClInclude>
+    <ClInclude Include="Units\LightArcher.h">
+      <Filter>Units</Filter>
+    </ClInclude>
+    <ClInclude Include="Units\Spearman.h">
+      <Filter>Units</Filter>
+    </ClInclude>
+    <ClInclude Include="Units\Swordsman.h">
+      <Filter>Units</Filter>
+    </ClInclude>
+    <ClInclude Include="Units\Unit.h">
+      <Filter>Units</Filter>
+    </ClInclude>
+    <ClInclude Include="Units\UnitType.h">
+      <Filter>Units</Filter>
+    </ClInclude>
+    <ClInclude Include="Units\UnitTypeInfo.h">
+      <Filter>Units</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
